@@ -4,42 +4,42 @@ sap.ui.define([
 ], (Controller,UIComponent) => {
     "use strict";
 
-    return Controller.extend("pocapm.controller.PAGE1", {
+    return Controller.extend("pocapm.controller.card", {
         onInit() {
         },
-        Vendor:function(){
+        OnVendor:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("Vendor")
         },
-        Material:function(){
+        OnMaterial:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("material")
         },
-        GoodsHeader:function(){
+        OnGoodsHeader:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("GoodsHeader")
         },
-        GoodsItems:function(){
+        OnGoodsItems:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("GoodsItems")
         },
-        InvHeader:function(){
+        OnInvHeader:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("InvHeader")
         },
-        InvItems:function(){
+        OnInvItems:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("InvItems")
         },
-        POHeader:function(){
+        OnPOHeader:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("POHeader")
         },
-        POItems:function(){
+        OnPOItems:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("POItems")
         },
-        Audit:function(){
+        OnAudit:function(){
             var a = UIComponent.getRouterFor(this);
             a.navTo("Audit")
         }

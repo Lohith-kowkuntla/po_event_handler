@@ -153,8 +153,8 @@
       ],
       "targets": {
         "TargetPAGE1": {
-          "id": "PAGE1",
-          "name": "PAGE1"
+          "id": "card",
+          "name": "card"
         },"Vendor": {
           "id": "Vendor",
           "name": "vendormaster"

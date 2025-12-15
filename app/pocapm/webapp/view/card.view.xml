@@ -1,0 +1,26 @@
+<mvc:View controllerName="pocapm.controller.card"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="firstpage" title="{i18n>title}">
+   <HBox 
+   >
+   
+    <GenericTile press="OnVendor" header="Vendor data"></GenericTile>
+    <GenericTile press="OnMaterial" header="Material data"></GenericTile>
+    <GenericTile press="OnGoodsHeader" header="Goods Receipt Header"></GenericTile>
+    <GenericTile press="OnGoodsItems" header="Goods Receipt Item"></GenericTile>
+    <GenericTile press="OnInvHeader" header="Invoice Header"></GenericTile>
+    </HBox>
+    <HBox
+    > 
+    <HBox
+    >
+        
+    </HBox>
+    <GenericTile press="OnInvItems" header="Invoice Item"></GenericTile>
+    <GenericTile press="OnPOHeader" header="Purchase Order Header"></GenericTile>
+    <GenericTile press="OnPOItems" header="Purchase Order Items"></GenericTile>
+    <GenericTile press="OnAudit" header="Audit"></GenericTile>
+    </HBox>
+    </Page>
+</mvc:View>
